@@ -1,0 +1,114 @@
+/* PrismJS "Liquid Glass and Metal" Theme */
+
+code[class*="language-"],
+pre[class*="language-"] {
+  color: #e4e4e7; /* Zinc 200 (silver) */
+  background: transparent;
+  text-shadow: 0 0 8px rgba(228, 228, 231, 0.1);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  direction: ltr;
+  text-align: left;
+  white-space: pre;
+  word-spacing: normal;
+  word-break: normal;
+  tab-size: 2;
+  hyphens: none;
+}
+
+/* Code blocks */
+pre[class*="language-"] {
+  padding: 1rem;
+  margin: 0;
+  overflow: auto;
+  border-radius: 0.75rem;
+  background-color: rgba(9, 9, 11, 0.5); /* Zinc 950 / 50% */
+  /* Scrollbar is styled globally via custom-scrollbar class, but can add here if needed */
+}
+
+/* Inline code */
+:not(pre) > code[class*="language-"] {
+  padding: 0.1em;
+  border-radius: 0.3em;
+  white-space: normal;
+}
+
+/* Metallic Syntax Palette */
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+  color: #71717a; /* Zinc 500 (dim metallic gray) */
+  font-style: italic;
+}
+
+.token.punctuation {
+  color: #a1a1aa; /* Zinc 400 */
+}
+
+.token.namespace {
+  opacity: 0.8;
+}
+
+/* Soft Titanium (strings, attributes) */
+.token.property,
+.token.tag,
+.token.boolean,
+.token.number,
+.token.constant,
+.token.symbol,
+.token.deleted {
+  color: #d1d5db; /* Gray 300 */
+}
+
+.token.selector,
+.token.attr-name,
+.token.string,
+.token.char,
+.token.builtin,
+.token.inserted {
+  color: #93c5fd; /* Soft metallic blue/cyan for strings */
+  text-shadow: 0 0 6px rgba(147, 197, 253, 0.2);
+}
+
+/* Muted Steel Blue (keywords) */
+.token.operator,
+.token.entity,
+.token.url,
+.language-css .token.string,
+.style .token.string {
+  color: #94a3b8; /* Slate 400 */
+}
+
+.token.atrule,
+.token.attr-value,
+.token.keyword {
+  color: #cbd5e1; /* Slate 300 (lighter steel) */
+  font-weight: 500;
+}
+
+/* Glowing Cyan/Purple for Functions and Classes */
+.token.function,
+.token.class-name {
+  color: #c4b5fd; /* Violet 300 */
+  text-shadow: 0 0 8px rgba(196, 181, 253, 0.3);
+}
+
+.token.regex,
+.token.important,
+.token.variable {
+  color: #e4e4e7; /* Silver for variables */
+}
+
+.token.important,
+.token.bold {
+  font-weight: bold;
+}
+.token.italic {
+  font-style: italic;
+}
+
+.token.entity {
+  cursor: help;
+}

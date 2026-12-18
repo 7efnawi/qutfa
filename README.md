@@ -40,8 +40,8 @@ Qutfa (قُطفة — "a snippet, a picked piece") is a professional-grade code 
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-url>
-cd Qutfa
+git clone https://github.com/7efnawi/qutfa.git
+cd qutfa
 ```
 
 ### 2. Install dependencies
